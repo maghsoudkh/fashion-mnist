@@ -1,9 +1,9 @@
-# Fashion-MNIST Image Classifier with TensorFlow
+# Fashion-MNIST image classifier with TensorFlow
 
-A small fully connected neural network that classifies the 10 clothing categories of [Fashion-MNIST](https://github.com/zalandoresearch/fashion-mnist) (28×28 grayscale images).
+A small fully connected neural network that classifies the 10 clothing categories of [Fashion-MNIST](https://github.com/zalandoresearch/fashion-mnist), a set of 28×28 grayscale images.
 
-**Pipeline:** TensorFlow Datasets loading → normalization to [0, 1] → batching (32) → `Flatten → Dense(64, ReLU) → Dense(10, softmax)` → Adam optimizer with sparse categorical cross-entropy.
+The notebook loads the data with TensorFlow Datasets, scales the pixels to the range 0 to 1 and batches them in groups of 32. The model is `Flatten → Dense(64, ReLU) → Dense(10, softmax)`, trained with Adam and sparse categorical cross-entropy.
 
-**Result:** about **87 % test accuracy** after 5 epochs. A custom Keras callback stops training once training accuracy passes 90 %.
+After 5 epochs the model reaches about 87 % accuracy on the test set. A custom Keras callback stops training once the training accuracy passes 90 %.
 
-Open [`computer_vision_.ipynb`](computer_vision_.ipynb) to see the code and outputs. It runs top to bottom with `tensorflow` and `tensorflow-datasets` installed.
+[`computer_vision_.ipynb`](computer_vision_.ipynb) has the code and its outputs. It runs from top to bottom with `tensorflow` and `tensorflow-datasets` installed.
