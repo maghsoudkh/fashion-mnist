@@ -7,3 +7,7 @@ The notebook loads the data with TensorFlow Datasets, scales the pixels to the r
 After 5 epochs the model reaches about 87 % accuracy on the test set. A custom Keras callback stops training once the training accuracy passes 90 %.
 
 [`computer_vision_.ipynb`](computer_vision_.ipynb) has the code and its outputs. It runs from top to bottom with `tensorflow` and `tensorflow-datasets` installed.
+
+## License
+
+[MIT](LICENSE)
